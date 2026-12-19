@@ -1,0 +1,20 @@
+{
+  "name": "frontend-gestalt",
+  "version": "1.1.0",
+  "description": "게슈탈트 원칙 기반 프론트엔드 UI 제작·개선·디자인 리뷰 스킬. Frontend UI design, layout and visual audit grounded in Gestalt principles.",
+  "author": {
+    "name": "yeongkyo1997",
+    "url": "https://github.com/yeongkyo1997"
+  },
+  "homepage": "https://github.com/yeongkyo1997/frontend-gestalt",
+  "repository": "https://github.com/yeongkyo1997/frontend-gestalt",
+  "license": "Apache-2.0",
+  "keywords": [
+    "frontend",
+    "ui",
+    "design",
+    "gestalt",
+    "a11y",
+    "korean"
+  ]
+}
